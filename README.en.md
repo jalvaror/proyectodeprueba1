@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-A personal software engineering project under active development. Its goal is to build a working solution while applying software design, backend development, database management, testing, security, and documentation practices.
+A personal software engineering project by **Álvaro Fábrega, Software Engineer**. Its goal is to build a working solution while applying sound practices in software design, backend development, database management, testing, security, and documentation.
 
 > **Status:** early development stage. This repository currently contains the monorepo structure, a starter API, and an initial data schema. Planned features should not be considered implemented until supported by working code and tests.
 
@@ -95,6 +95,6 @@ See [docs/ROADMAP.md](docs/ROADMAP.md) for upcoming milestones and implementatio
 
 ## Author
 
-**Álvaro Fábrega** — personal project for learning and demonstrating software engineering practices.
+**Álvaro Fábrega** — Software Engineer.
 
-This project evolves incrementally. Decisions and features will be documented as they are implemented and validated.
+This project is part of my professional portfolio and evolves incrementally. Decisions and features will be documented as they are implemented and validated.
