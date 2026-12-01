@@ -1,8 +1,8 @@
-# Proyecto de portafolio | Software Engineering
+# Proyecto de portafolio | Ingeniería de Software
 
 [English version](README.en.md)
 
-Proyecto personal de ingeniería de software en construcción. El objetivo es desarrollar una solución funcional aplicando fundamentos de diseño, desarrollo, bases de datos, pruebas, seguridad y documentación.
+Proyecto personal de ingeniería de software desarrollado por **Álvaro Fábrega, Ingeniero de Software**. El objetivo es construir una solución funcional aplicando buenas prácticas de diseño, desarrollo, bases de datos, pruebas, seguridad y documentación.
 
 > **Estado:** etapa inicial de desarrollo. Este repositorio contiene la estructura del monorepo, una API base y el esquema inicial de datos. Las funcionalidades descritas como futuras no se consideran implementadas hasta que exista código y pruebas que las respalden.
 
@@ -95,6 +95,6 @@ Consulta [docs/ROADMAP.md](docs/ROADMAP.md) para ver las siguientes etapas y el 
 
 ## Autor
 
-**Álvaro Fábrega** — proyecto personal de aprendizaje y demostración de ingeniería de software.
+**Álvaro Fábrega** — Ingeniero de Software.
 
-Este proyecto evoluciona de forma incremental. Las decisiones y funcionalidades se documentarán a medida que se implementen y validen.
+Este proyecto forma parte de mi portafolio profesional y evoluciona de forma incremental. Las decisiones y funcionalidades se documentarán a medida que se implementen y validen.
